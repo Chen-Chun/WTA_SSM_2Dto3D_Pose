@@ -1,0 +1,10 @@
+This repository builds upon components and dataset preparation from:
+
+  "Uplift-Upsample-3DHPE" by goldbricklemon
+  GitHub: https://github.com/goldbricklemon/uplift-upsample-3dhpe
+  License: MIT License
+
+The derived work (WTA_SSM_2Dto3D_Pose) extends and modifies the model architecture and
+training pipeline for temporal stability and frame selection tasks.
+
+All rights to the original components remain with their respective authors.
